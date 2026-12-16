@@ -16,7 +16,8 @@ public class WachtrijLogic : MonoBehaviour
     {
         foreach (var person in peopleInsideRow)
         {
-            checkpointStata.Add(person, 0);
+            int currentIndex = person.GetComponent<Visitor>().currentDestinationPoint;
+            checkpointStata.Add(person, currentIndex);
         }
         if (peopleInsideRow.Length > 0)
         {
