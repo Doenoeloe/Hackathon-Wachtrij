@@ -831,7 +831,7 @@ MonoBehaviour:
     m_OverrideState: 1
     m_Value: 4
   lightTransportRayTracingNormalBias:
-    m_OverrideState: 0
+    m_OverrideState: 1
     m_Value: 0
   patchFilteringTemporalSmoothing:
     m_OverrideState: 1
@@ -1010,7 +1010,7 @@ MonoBehaviour:
     m_OverrideState: 1
     m_Value: 0
   m_DepthSampling:
-    m_OverrideState: 0
+    m_OverrideState: 1
     m_Value: 0
   m_TemporalFilter:
     m_OverrideState: 1
